@@ -1,1 +1,1 @@
-./social-app/README.md
+social-app/README.md
